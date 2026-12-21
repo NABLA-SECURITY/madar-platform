@@ -1,0 +1,51 @@
+name: "بلاغ خلل · Bug report"
+description: "أبلغ عن خلل في المنصة. Report a problem on the platform."
+title: "[Bug] "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **للثغرات الأمنية لا تفتح بلاغًا عامًا**، راجع سياسة الإبلاغ الأمني (`SECURITY.md`). تجنّب كتابة حلول السيناريوهات.
+
+        **Do not report security vulnerabilities here**; see `SECURITY.md`. Please avoid scenario spoilers.
+  - type: dropdown
+    id: track
+    attributes:
+      label: "المسار · Track"
+      options:
+        - Portal
+        - SOC
+        - GRC
+        - Pentest
+    validations:
+      required: true
+  - type: input
+    id: environment
+    attributes:
+      label: "المتصفح ونظام التشغيل · Browser & OS"
+      placeholder: "Chrome 140, Windows 11"
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: "خطوات إعادة الخلل · Steps to reproduce"
+      placeholder: |
+        1.
+        2.
+        3.
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: "المتوقع · Expected behavior"
+    validations:
+      required: true
+  - type: textarea
+    id: actual
+    attributes:
+      label: "ما حدث فعلًا · Actual behavior"
+    validations:
+      required: true

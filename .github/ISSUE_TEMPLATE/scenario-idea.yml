@@ -1,0 +1,30 @@
+name: "فكرة سيناريو أو ميزة · Scenario or feature idea"
+description: "اقترح سيناريو تدريبيًا أو ميزة. Suggest a training scenario or feature."
+title: "[Idea] "
+labels: ["enhancement"]
+body:
+  - type: dropdown
+    id: track
+    attributes:
+      label: "المسار · Track"
+      options:
+        - Portal
+        - SOC
+        - GRC
+        - Pentest
+    validations:
+      required: true
+  - type: textarea
+    id: idea
+    attributes:
+      label: "الفكرة · Scenario or feature idea"
+      description: "استخدم أمثلة افتراضية فقط، دون بيانات جهات حقيقية. Use fictional examples only, no real organizations' data."
+    validations:
+      required: true
+  - type: textarea
+    id: objective
+    attributes:
+      label: "الهدف التعليمي · Learning objective"
+      description: "ما المهارة التي سيكتسبها المتدرب؟ What skill should the learner gain?"
+    validations:
+      required: true
