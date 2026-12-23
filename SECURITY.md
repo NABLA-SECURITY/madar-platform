@@ -8,9 +8,9 @@
 
 ## كيف تبلّغ
 
-- أرسل البلاغ بشكل خاص عبر [ibrahimxsec.tech](https://ibrahimxsec.tech/).
+- أرسل البلاغ بشكل خاص عبر [الإبلاغ الخاص عن الثغرات في GitHub](https://github.com/NABLA-SECURITY/madar-platform/security/advisories/new).
+- أو عبر الرسائل الخاصة على X: [@ibrhimIT](https://x.com/ibrhimIT).
 - **لا تفتح `Issue` عامة** لأي ثغرة أمنية.
-- ملف التواصل الأمني: [`security.txt`](https://madar.ibrahimxsec.tech/.well-known/security.txt).
 
 ضمّن في بلاغك: وصف المشكلة، وخطوات إعادة إنتاجها، وأثرها المتوقع، والمتصفح ونظام التشغيل.
 
@@ -34,8 +34,7 @@
 
 This policy covers the hosted platform: `madar.ibrahimxsec.tech`.
 
-- **Report privately** through [ibrahimxsec.tech](https://ibrahimxsec.tech/). Do **not** open a public issue for a vulnerability.
-- Security contact file: [`security.txt`](https://madar.ibrahimxsec.tech/.well-known/security.txt).
+- **Report privately** through [GitHub private vulnerability reporting](https://github.com/NABLA-SECURITY/madar-platform/security/advisories/new), or by direct message on X: [@ibrhimIT](https://x.com/ibrhimIT). Do **not** open a public issue for a vulnerability.
 - Include a description, reproduction steps, expected impact, and your browser and OS.
 - Allow reasonable time for a fix before public disclosure. Test only with your own browser and data. No denial of service, heavy automated scanning, social engineering, or testing of the hosting provider or other third parties.
 - **In scope:** real web, security-header, and UI vulnerabilities on the hosted platform.
