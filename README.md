@@ -21,15 +21,19 @@
 
 ### عن مَدار
 
-**مَدار** محاكي عربي لبيئات العمل السيبرانية من NABLA SECURITY. جرّب نفسك في وظائف الأمن السيبراني قبل أن تدخل دورات بحثًا عن المسار المناسب لك.
+**مَدار** محاكي عربي لبيئات العمل السيبرانية من **NABLA SECURITY**. قبل أن تسجّل في دورات أو منصات وتخسر وقتًا ومالًا، جرّب نفسك أولًا في وظائف الأمن السيبراني لتأخذ نظرة واقعية عن طبيعة العمل وتكتشف المسار المناسب لك.
+
+يوفّر **مَدار** مستوى تأسيسيًا بمساعد شخصي لمن لا يملك أدنى فكرة عن الوظيفة، كما يوفّر مستويات متقدمة تساعد المبتدئ على فهم العمل بعمق وتختبر مهارات أصحاب الخبرة.
+
+هدفنا تقديم بيئة مجانية وعملية لمن يبحث عن مساره ويريد تجربة الوظيفة فعليًا — ضمن مبادرة من **NABLA SECURITY** لتعزيز المحتوى التعليمي السيبراني.
 
 ### المسارات المتاحة الآن
 
-| المسار | المتاح الآن | قريبًا | الرابط |
+| المسار | المتاح الآن | أبرز المهام | الرابط |
 | ---: | ---: | ---: | :---: |
-| **Madar: SOC**<br>مركز العمليات الأمنية | 4 مستويات عملية: التأسيسي والمستويات 1–3 | — | [ابدأ](https://madar.ibrahimxsec.tech/soc/) |
-| **Madar: GRC**<br>الحوكمة والالتزام | التأسيسي والمستوى 1 وفق `ECC-2:2024` | المستويان 2 و3 | [ابدأ](https://madar.ibrahimxsec.tech/grc/) |
-| **Madar: Pentest**<br>اختبار الاختراق | `PT-L1` و`PT-C1` في بيئة طرفية وفحص آمنة | `PT-L2` و`PT-L3` | [ابدأ](https://madar.ibrahimxsec.tech/pentest/) |
+| **Madar: SOC**<br>مركز العمليات الأمنية | التأسيسي + المستويات 1–3 | فرز التنبيهات، تحليل السجلات الخام، ربط السياق، قرارات الاحتواء | [ابدأ](https://madar.ibrahimxsec.tech/soc/) |
+| **Madar: GRC**<br>الحوكمة والالتزام | التأسيسي + المستوى 1<br>*(المستويان 2 و3 قريبًا)* | تقييم مبني على الأدلة وفق `ECC‑2:2024` | [ابدأ](https://madar.ibrahimxsec.tech/grc/) |
+| **Madar: Pentest**<br>اختبار الاختراق | `PT‑L1` و`PT‑C1`<br>*(قريبًا: `PT‑L2` و`PT‑L3`)* | اختبار منضبط بالنطاق داخل طرفية محاكاة آمنة | [ابدأ](https://madar.ibrahimxsec.tech/pentest/) |
 
 ### لقطات من داخل المنصة
 
@@ -72,15 +76,17 @@
 
 ## Madar — Cyber Workplace Simulator
 
-**Madar** is an Arabic cyber-workplace simulator by [NABLA SECURITY](https://github.com/NABLA-SECURITY). Try yourself in real cybersecurity jobs before enrolling in courses, to find the path that fits you.
+**Madar** is an Arabic cyber-workplace simulator by **[NABLA SECURITY](https://github.com/NABLA-SECURITY)**. Try realistic cybersecurity roles before spending time and money on courses and platforms.
+
+It offers a guided foundational level with a personal assistant for beginners, plus advanced levels that build depth and challenge experienced practitioners, as a free educational initiative.
 
 Full English localization is planned on the roadmap, after the Arabic release is cemented.
 
 | Track | Available now | Highlights | Live |
 | :--- | :--- | :--- | :---: |
 | **Madar: SOC** | Foundational + Levels 1–3 | Alert triage, raw log analysis, threat context, containment decisions | [Open](https://madar.ibrahimxsec.tech/soc/) |
-| **Madar: GRC** | Foundational + Level 1 (Levels 2–3 coming soon) | Evidence-based assessment against `ECC-2:2024` | [Open](https://madar.ibrahimxsec.tech/grc/) |
-| **Madar: Pentest** | `PT-L1`, `PT-C1` (`PT-L2`, `PT-L3` coming soon) | Scope-first engagement in a safe, simulated terminal | [Open](https://madar.ibrahimxsec.tech/pentest/) |
+| **Madar: GRC** | Foundational + Level 1 (Levels 2–3 coming soon) | Evidence-based assessment against `ECC‑2:2024` | [Open](https://madar.ibrahimxsec.tech/grc/) |
+| **Madar: Pentest** | `PT‑L1`, `PT‑C1` (`PT‑L2`, `PT‑L3` coming soon) | Scope-first engagement in a safe, simulated terminal | [Open](https://madar.ibrahimxsec.tech/pentest/) |
 
 **Free, in your browser:** no sign-up, no installation, no data collection. Best experienced on a desktop screen.
 
